@@ -1,3 +1,8 @@
 <template>
-  <a-typography-title :level="3">Task Manager</a-typography-title>
+  <a-layout>
+    <a-layout-header style="color: #fff">Task Manager</a-layout-header>
+    <a-layout-content>
+      <router-view />
+    </a-layout-content>
+  </a-layout>
 </template>
